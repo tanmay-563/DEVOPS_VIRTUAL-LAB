@@ -1,11 +1,138 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>DevOps Lab</title>
-  <meta charset="UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Lab | CI/CD Pipeline</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0f172a, #1e293b);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 750px;
+            width: 100%;
+            padding: 50px 30px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(45, 212, 191, 0.12);
+            color: #5eead4;
+            border: 1px solid rgba(45, 212, 191, 0.3);
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            color: #5eead4;
+            font-size: clamp(24px, 5vw, 36px);
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #cbd5e1;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .pipeline {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 30px;
+        }
+
+        .stage {
+            background: #1e293b;
+            border: 1px solid #475569;
+            padding: 14px 20px;
+            border-radius: 10px;
+            color: #e2e8f0;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .stage:hover {
+            transform: translateY(-5px);
+            border-color: #2dd4bf;
+            color: #5eead4;
+        }
+
+        .arrow {
+            color: #2dd4bf;
+            font-size: 22px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        @media (max-width: 500px) {
+            .arrow {
+                display: none;
+            }
+
+            .pipeline {
+                flex-direction: column;
+            }
+
+            .stage {
+                width: 80%;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <h1 style="color: aquamarine;"> DevOps tanmay updation check CI/CD Pipeline Working</h1>
-  <p>Git → Docker → Kubernetes → CI/CD</p>
+    <div class="container">
+
+        <div class="badge">● DevOps Lab | CI/CD Status</div>
+
+        <h1>DevOps tanmay updation check CI/CD Pipeline Working</h1>
+
+        <p>Git → Docker → Kubernetes → CI/CD</p>
+
+        <div class="pipeline">
+            <div class="stage">Git</div>
+            <span class="arrow">→</span>
+            <div class="stage">Docker</div>
+            <span class="arrow">→</span>
+            <div class="stage">Kubernetes</div>
+            <span class="arrow">→</span>
+            <div class="stage">CI/CD</div>
+        </div>
+
+        <div class="footer">
+            DevOps Lab | Continuous Integration & Continuous Deployment
+        </div>
+
+    </div>
 </body>
 </html>
